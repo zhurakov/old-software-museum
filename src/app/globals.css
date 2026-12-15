@@ -147,9 +147,9 @@
 
 
 @media (max-width: 680px) {
-  .hero-screens { height: 330px; margin-top: 10px; }
+  .hero-screens { height: 560px; margin-top: 10px; }
   .hero-screens .s1 { width: 64%; top: 0; }
   .hero-screens .s2 { width: 64%; top: 70px; }
-  .hero-screens .s3 { width: 58%; bottom: 0; }
+  .hero-screens .s3 { width: 58%; bottom: 10px; }
   .exhibit-screen { padding: 0 2%; }
 }
